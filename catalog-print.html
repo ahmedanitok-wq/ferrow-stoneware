@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>Ferrow Stoneware trade catalog, sample pages</title>
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=zodiak@700&display=swap">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500&display=swap">
+<style>
+/* Every length is a multiple of --mm and every type size a multiple of --pt.
+   Print uses real millimetres and points; the screen rescales the same sheet. */
+:root { --mm: 1mm; --pt: 1pt; --ink: #14262b; --muted: #4c5f65; --line: #cfd9dc; }
+@page { size: A4 landscape; margin: 0; }
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+body, h1, h2, h3, p, ul, ol, table, address { margin: 0; padding: 0; }
+body { font: 400 calc(var(--pt) * 8.5)/1.45 Satoshi, Arial, sans-serif; color: var(--ink); background: #fff; }
+h1, h2 { font-family: Zodiak, Georgia, serif; font-weight: 700; line-height: .98; letter-spacing: -.02em; text-wrap: balance; }
+h3, th { font-size: inherit; font-weight: 500; }
+ul, ol { list-style: none; }
+address { font-style: normal; }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+:focus-visible { outline: 3px solid #1f4f7a; outline-offset: 3px; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; vertical-align: baseline; padding: 0; }
+.num { font-variant-numeric: tabular-nums; }
+
+.sheet { position: relative; overflow: hidden; background: #fff; width: calc(var(--mm) * 297); height: calc(var(--mm) * 210); break-after: page; break-inside: avoid; }
+.sheet:last-of-type { break-after: auto; }
+.folio { position: absolute; left: calc(var(--mm) * 15); right: calc(var(--mm) * 15); bottom: calc(var(--mm) * 9); display: flex; justify-content: space-between; color: var(--muted); font-size: calc(var(--pt) * 8); }
+
+/* 1 Cover: the photo's ground is the page colour, so the bowl sits on the sheet */
+.cover { background: #ddb05a; }
+.cover img { position: absolute; right: 0; top: 0; height: 100%; width: auto; max-width: none; }
+.cover h1 { position: absolute; left: calc(var(--mm) * 15); top: calc(var(--mm) * 15); font-size: calc(var(--pt) * 84); }
+.cover p { position: absolute; left: calc(var(--mm) * 15); bottom: calc(var(--mm) * 14); font-size: calc(var(--pt) * 13); line-height: 1.4; }
+
+/* 2 Introduction and contents */
+.intro .photo { position: absolute; left: 0; top: 0; width: calc(var(--mm) * 132); height: 100%; object-fit: cover; }
+.intro .text { position: absolute; left: calc(var(--mm) * 148); right: calc(var(--mm) * 15); top: calc(var(--mm) * 22); }
+.intro h2 { font-size: calc(var(--pt) * 38); }
+.intro p { margin-top: calc(var(--mm) * 5); font-size: calc(var(--pt) * 11); line-height: 1.5; text-wrap: pretty; }
+.intro h2 + p { margin-top: calc(var(--mm) * 9); }
+.intro table { margin-top: calc(var(--mm) * 13); font-size: calc(var(--pt) * 10); }
+.intro td { padding: calc(var(--mm) * 2.6) 0; border-top: calc(var(--mm) * .2) solid var(--line); }
+.intro td:last-child { text-align: right; }
+.intro .folio { left: calc(var(--mm) * 148); }
+
+/* 3 Every piece */
+.grid h2 { position: absolute; left: calc(var(--mm) * 15); top: calc(var(--mm) * 12); font-size: calc(var(--pt) * 20); }
+.grid ul { position: absolute; left: calc(var(--mm) * 15); right: calc(var(--mm) * 15); top: calc(var(--mm) * 25); display: grid; grid-template-columns: repeat(6, 1fr); gap: calc(var(--mm) * 4.5) calc(var(--mm) * 8); }
+.grid li img { width: 100%; height: auto; margin-bottom: calc(var(--mm) * 1.6); }
+.grid li { font-size: calc(var(--pt) * 7.6); line-height: 1.35; }
+.grid li p { color: var(--muted); }
+
+/* 4 Sizes and ordering */
+.specs h2 { font-size: calc(var(--pt) * 20); }
+.specs .body { position: absolute; left: calc(var(--mm) * 15); right: calc(var(--mm) * 15); top: calc(var(--mm) * 12); }
+.specs table { margin-top: calc(var(--mm) * 5); }
+.specs thead th { font-weight: 400; color: var(--muted); padding-bottom: calc(var(--mm) * 1.5); }
+.specs tbody > tr > * { padding: calc(var(--mm) * .85) 0; border-top: calc(var(--mm) * .2) solid var(--line); }
+.specs :is(th, td):last-child { text-align: right; }
+.order { margin-top: calc(var(--mm) * 7); }
+.order ol { margin-top: calc(var(--mm) * 4); display: grid; grid-template-columns: repeat(5, 1fr); gap: calc(var(--mm) * 7); }
+.order p { text-wrap: pretty; }
+.note { position: absolute; left: calc(var(--mm) * 15); bottom: calc(var(--mm) * 9); color: var(--muted); font-size: calc(var(--pt) * 8); z-index: 1; }
+
+/* a link in the PDF would keep the address it was exported from */
+@media print { .note a { display: none; } }
+@media screen { .note span { display: none; } .sheet a { padding: 15px 0; } }
+
+.tools { display: none; }
+@media screen {
+  :root { --mm: calc(min(100vw - 64px, 1188px) / 297); --pt: calc(var(--mm) * .3528); }
+  body { background: #dfe6e8; padding-bottom: 32px; }
+  .tools { display: flex; justify-content: space-between; width: calc(var(--mm) * 297); margin: 0 auto; }
+  .tools > * { display: flex; align-items: center; min-height: 56px; padding: 0; border: 0; background: none; color: inherit; font: 500 16px/1.4 Satoshi, Arial, sans-serif; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .25em; cursor: pointer; }
+  .sheet { margin: 0 auto 24px; }
+}
+/* Below 900px a scaled A4 sheet is too small to read, so the pages reflow. */
+@media screen and (max-width: 900px) {
+  :root { --mm: 1.6px; --pt: 1.65px; }
+  body { padding: 0 12px 12px; }
+  .tools, .sheet { width: auto; }
+  .sheet { height: auto; margin-bottom: 12px; padding: 32px 20px 24px; }
+  .folio, .cover :is(h1, p), .intro .text, .grid :is(h2, ul), .specs .body, .note { position: static; }
+  .folio { margin-top: 32px; }
+  .cover { display: flex; flex-direction: column; padding-bottom: 0; }
+  .cover h1 { font-size: clamp(56px, 17vw, 130px); }
+  .cover p { order: 1; margin-top: 16px; font-size: 18px; }
+  .cover img { order: 2; position: static; width: 100%; height: auto; }
+  .intro .photo { width: calc(100% + 40px); max-width: none; height: 70vw; margin: -32px -20px 32px; }
+  .intro .photo { position: static; }
+  .intro h2 { font-size: clamp(36px, 10vw, 64px); }
+  .intro :is(p, table) { font-size: 17px; max-width: 36em; }
+  .grid h2, .specs h2 { font-size: 34px; }
+  .grid ul { margin-top: 24px; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 24px 12px; }
+  .grid li { font-size: 15px; }
+  .specs table { margin-top: 24px; font-size: 15px; }
+  .order { margin-top: 48px; }
+  .order ol { margin-top: 24px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; font-size: 16px; }
+  .note { margin-top: 32px; font-size: 14px; }
+}
+@media screen and (max-width: 900px) {
+  .specs thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .specs table { display: block; }
+  .specs tbody { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 0 32px; }
+  .specs tbody tr { display: grid; grid-template-columns: 1fr auto; align-content: start; gap: 2px 16px; padding: 12px 0; border-top: 1px solid var(--line); }
+  .specs tbody > tr > * { padding: 0; border: 0; }
+  .specs tbody td:nth-child(n+3) { grid-column: 1 / -1; text-align: left; }
+  .specs tbody td:empty { display: none; }
+  .specs tbody td:nth-child(3)::after { content: " wide"; }
+  .specs tbody td:nth-child(4)::after { content: " high"; }
+  .specs tbody td:last-child::after { content: " per carton"; }
+}
+</style>
+</head>
+<body>
+<div class="tools"><a href="catalog.html">Back to the website</a><button type="button" onclick="print()">Save as PDF</button></div>
+<main>
+  <section class="sheet cover" aria-label="Page 1, cover">
+    <img src="img/print/iron-wide.jpg" width="1380" height="1600" alt="Large bowl, rust and pale blue inside with a near-black rim">
+    <h1>Trade<br>catalog</h1>
+    <p>Ferrow Stoneware<br>2027, sample pages</p>
+  </section>
+
+  <section class="sheet intro" aria-label="Page 2, introduction and contents">
+    <img class="photo" src="img/print/wheel-wide.jpg" width="1600" height="1068" alt="Potter's hands smoothing the rim of a bowl on the wheel" style="object-position: 52% 50%">
+    <div class="text">
+      <h2>Stoneware for daily service</h2>
+      <p>Ferrow started in 1996 with one second-hand kiln in an old net loft in Port Ferrow, Oregon. Nine of us now throw, trim, glaze and pack every piece in the same building.</p>
+      <p>We fire two gas kilns to 1,260 °C, four times a week. That heat closes the clay, so plates keep water out through years of daily service. Every piece is dishwasher safe.</p>
+      <table>
+        <caption hidden>Contents</caption>
+        <tbody id="contents"></tbody>
+      </table>
+    </div>
+    <p class="folio"><span>Ferrow trade catalog 2027</span><span>2</span></p>
+  </section>
+
+  <section class="sheet grid" aria-label="Page 3, every piece">
+    <h2>Seventeen pieces in six glazes</h2>
+    <ul id="pieces"></ul>
+    <p class="folio"><span>Ferrow trade catalog 2027</span><span>3</span></p>
+  </section>
+
+  <section class="sheet specs" aria-label="Page 4, sizes and ordering">
+    <div class="body">
+      <h2>Sizes and cartons</h2>
+      <table>
+        <colgroup><col style="width:31%"><col style="width:11%"><col style="width:17%"><col style="width:15%"><col style="width:16%"><col></colgroup>
+        <thead><tr><th scope="col">Piece</th><th scope="col">Code</th><th scope="col">Diameter</th><th scope="col">Height</th><th scope="col">Capacity</th><th scope="col">Carton</th></tr></thead>
+        <tbody id="sizes"></tbody>
+      </table>
+      <div class="order">
+        <h2>How to order</h2>
+        <ol class="num">
+          <li><h3>1. Samples</h3><p>Choose any three pieces for $60. We take the $60 off your first order.</p></li>
+          <li><h3>2. Minimum order</h3><p>Six cartons, in any mix of pieces and glazes.</p></li>
+          <li><h3>3. Lead time</h3><p>Five weeks from your deposit. Repeat orders take three.</p></li>
+          <li><h3>4. Delivery</h3><p>By pallet across the lower 48 states. We replace breakages reported within seven days.</p></li>
+          <li><h3>Ask for prices</h3><address><a href="mailto:trade@example.com">trade@example.com</a><br>(503) 555-0142</address></li>
+        </ol>
+      </div>
+    </div>
+    <p class="note">Demo site for a made-up company, built as a portfolio example. Photos credited on the <a href="credits.html">credits page</a><span>website's credits page</span>.</p>
+    <p class="folio"><span></span><span>4</span></p>
+  </section>
+</main>
+<script src="site.js"></script>
+<script>
+  // The print catalog reads the website's product list, so one edit changes both.
+  $('#contents').innerHTML = unique('type').map(t => `<tr><td>${t}</td><td>${PRODUCTS.filter(p => p.type === t).length} pieces</td><td>Pages 3, 4</td></tr>`).join('');
+  $('#pieces').innerHTML = PRODUCTS.map(p => `<li><img src="${p.photo.replace("products", "print").replace("webp", "jpg")}" width="480" height="480" alt="${p.alt}"><h3>${p.name}</h3><p class="num">${p.code}, ${p.w} × ${p.h} mm</p></li>`).join('');
+  $('#sizes').innerHTML = PRODUCTS.map(p => `<tr><th scope="row">${p.name}</th><td>${p.code}</td><td>${length(p.w)}</td><td>${length(p.h)}</td><td>${volume(p.ml)}</td><td>${p.carton}</td></tr>`).join('');
+</script>
+</body>
+</html>

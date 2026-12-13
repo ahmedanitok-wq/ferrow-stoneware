@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>Catalog | Ferrow Stoneware</title>
+<meta name="description" content="All 17 Ferrow pieces with sizes, item codes and glazes.">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=zodiak@700&display=swap">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500&display=swap">
+<link rel="stylesheet" href="site.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="head">
+  <div class="wrap">
+    <a class="logo" href="index.html">Ferrow</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="catalog.html" aria-current="page">Catalog</a>
+      <a href="index.html#studio">Studio</a>
+      <a href="index.html#ordering">Ordering</a>
+      <a href="index.html#enquire">Trade price list</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap top">
+    <h1 class="title">Trade catalog</h1>
+    <p class="lead">Seventeen pieces in six glazes, sold by the carton.</p>
+  </div>
+  <div class="wrap shop">
+    <form class="filters" id="filters" role="search" aria-label="Filter products" autocomplete="off">
+      <div class="find">
+        <div class="field"><label for="q">Name or code</label><input type="search" id="q" name="q" spellcheck="false"></div>
+        <button class="open" type="button" aria-expanded="false" aria-controls="panel">Filters</button>
+      </div>
+      <div class="panel" id="panel">
+        <fieldset data-key="type"><legend>Type</legend></fieldset>
+        <fieldset data-key="glaze"><legend>Glaze</legend></fieldset>
+      </div>
+    </form>
+    <section aria-label="Products">
+      <div class="status"><p class="num" id="count" role="status"></p><button class="link" id="clear" type="button" hidden>Clear filters</button></div>
+      <ul class="cards" id="grid"></ul>
+      <div class="none" id="none" hidden><h2>No piece matches</h2><p>Check the code, or clear the filters to see the whole range.</p><button class="link" type="button" id="clear2">Clear filters</button></div>
+    </section>
+  </div>
+  <section class="soft">
+    <div class="wrap ask">
+      <div><h2>Prices are on the trade list</h2><p class="lead">We send it to cafes, restaurants and shops.</p></div>
+      <a class="btn" href="index.html#enquire">Request the trade price list</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h2>Ferrow Stoneware</h2>
+        <address>14 Net Loft Lane, Port Ferrow, Oregon<br>A made-up address in a made-up town</address>
+      </div>
+      <div>
+        <h2>Catalog</h2>
+        <ul>
+          <li><a href="catalog.html?type=Plates">Plates</a></li>
+          <li><a href="catalog.html?type=Bowls">Bowls</a></li>
+          <li><a href="catalog.html?type=Serving+bowls">Serving bowls</a></li>
+          <li><a href="catalog.html?type=Cups+and+dishes">Cups and dishes</a></li>
+          <li><a href="trade-catalog-sample.pdf">Print catalog sample (PDF)</a></li>
+        </ul>
+      </div>
+      <div class="direct">
+        <h2>Contact</h2>
+        <a class="num" href="tel:+15035550142">(503) 555-0142</a>
+        <a href="mailto:trade@example.com">trade@example.com</a>
+      </div>
+    </div>
+    <p class="demo-note">Demo site for a made-up company, built as a portfolio example. Photos credited on the <a href="credits.html">credits page</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

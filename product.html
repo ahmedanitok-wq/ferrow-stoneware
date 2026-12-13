@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>Product | Ferrow Stoneware</title>
+<meta name="description" content="Size, capacity, glaze and carton quantity for one Ferrow piece.">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=zodiak@700&display=swap">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500&display=swap">
+<link rel="stylesheet" href="site.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="head">
+  <div class="wrap">
+    <a class="logo" href="index.html">Ferrow</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="catalog.html">Catalog</a>
+      <a href="index.html#studio">Studio</a>
+      <a href="index.html#ordering">Ordering</a>
+      <a href="index.html#enquire">Trade price list</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="demo" aria-label="Editing demo">
+    <div class="wrap">
+      <div class="bar"><p>Editing demo</p><button class="link" id="demo" type="button" aria-expanded="false" aria-controls="edit">Show how your team would edit this page</button></div>
+      <form class="edit" id="edit" autocomplete="off" hidden>
+        <div class="field wide"><label for="e-name">Name</label><input type="text" id="e-name" maxlength="80"></div>
+        <div class="field"><label for="e-glaze">Glaze</label><select id="e-glaze"></select></div>
+        <div class="field"><label for="e-size">Width x height, mm</label><input type="text" id="e-size" maxlength="20"></div>
+        <div class="field"><label for="e-carton">Per carton</label><input type="text" id="e-carton" maxlength="30"></div>
+        <div class="field wide"><label for="e-photo">Replace photo</label><input type="file" id="e-photo" accept="image/*"></div>
+        <p id="e-note" role="status">Change a field and the page below follows. The photo stays on your device. A finished site would save this form in its editor.</p>
+      </form>
+    </div>
+  </section>
+  <article class="item">
+    <div class="pic"><img id="p-photo" alt="" width="900" height="900"></div>
+    <div class="tell">
+      <nav aria-label="Breadcrumb"><ol class="crumb"><li><a href="catalog.html">Catalog</a></li><li><a id="p-type" href="catalog.html"></a></li></ol></nav>
+      <h1 id="p-name" tabindex="-1"></h1>
+      <p class="code num" id="p-code"></p>
+      <table class="spec num"><caption class="sr">Specification</caption><tbody>
+        <tr><th scope="row">Diameter</th><td id="p-w"></td></tr>
+        <tr><th scope="row">Height</th><td id="p-h"></td></tr>
+        <tr><th scope="row">Capacity</th><td id="p-ml"></td></tr>
+        <tr><th scope="row">Glaze</th><td id="p-glaze"></td></tr>
+        <tr><th scope="row">Dishwasher safe</th><td>Yes</td></tr>
+        <tr><th scope="row">Per carton</th><td id="p-carton"></td></tr>
+      </tbody></table>
+      <a class="btn" id="p-quote" href="index.html#enquire">Request the trade price list</a>
+    </div>
+  </article>
+  <section class="wrap kin"><h2>Goes with</h2><ul class="cards" id="kin"></ul></section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h2>Ferrow Stoneware</h2>
+        <address>14 Net Loft Lane, Port Ferrow, Oregon<br>A made-up address in a made-up town</address>
+      </div>
+      <div>
+        <h2>Catalog</h2>
+        <ul>
+          <li><a href="catalog.html?type=Plates">Plates</a></li>
+          <li><a href="catalog.html?type=Bowls">Bowls</a></li>
+          <li><a href="catalog.html?type=Serving+bowls">Serving bowls</a></li>
+          <li><a href="catalog.html?type=Cups+and+dishes">Cups and dishes</a></li>
+          <li><a href="trade-catalog-sample.pdf">Print catalog sample (PDF)</a></li>
+        </ul>
+      </div>
+      <div class="direct">
+        <h2>Contact</h2>
+        <a class="num" href="tel:+15035550142">(503) 555-0142</a>
+        <a href="mailto:trade@example.com">trade@example.com</a>
+      </div>
+    </div>
+    <p class="demo-note">Demo site for a made-up company, built as a portfolio example. Photos credited on the <a href="credits.html">credits page</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

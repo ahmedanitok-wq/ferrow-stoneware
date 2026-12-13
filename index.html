@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<title>Ferrow Stoneware: trade tableware for cafes, restaurants and shops</title>
+<meta name="description" content="Demo site for a made-up stoneware studio that sells plates, bowls and cups by the carton.">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=zodiak@700&display=swap">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500&display=swap">
+<link rel="stylesheet" href="site.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="home" data-glaze="Sea">
+<header class="head">
+  <div class="wrap">
+    <a class="logo" href="index.html">Ferrow</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="catalog.html">Catalog</a>
+      <a href="index.html#studio">Studio</a>
+      <a href="index.html#ordering">Ordering</a>
+      <a href="index.html#enquire">Trade price list</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="words say">
+      <h1>Stoneware made for cafes and restaurants</h1>
+      <p>Ferrow throws, glazes and fires plates, bowls and cups in Port Ferrow, Oregon, and sells them by the carton to kitchens and shops.</p>
+      <div class="act">
+        <a class="btn" href="#enquire">Request the trade price list</a>
+        <a class="more" id="see" href="catalog.html?glaze=Sea">See the sea glaze pieces</a>
+      </div>
+    </div>
+    <fieldset class="words pick">
+      <legend class="sr">Show the glaze</legend>
+      <div class="row">
+        <label><input type="radio" name="glaze" value="Sea" checked><span>Sea</span></label>
+        <label><input type="radio" name="glaze" value="Rose"><span>Rose</span></label>
+        <label><input type="radio" name="glaze" value="Cobalt"><span>Cobalt</span></label>
+        <label><input type="radio" name="glaze" value="Oat"><span>Oat</span></label>
+        <label><input type="radio" name="glaze" value="Celadon"><span>Celadon</span></label>
+        <label><input type="radio" name="glaze" value="Iron"><span>Iron</span></label>
+      </div>
+    </fieldset>
+    <div class="stage">
+      <img data-for="Sea" class="on" src="img/glaze/sea.webp" srcset="img/glaze/sea-s.webp 720w, img/glaze/sea.webp 1280w" sizes="(max-width: 640px) 100vw, 60vw" width="1280" height="1600" alt="Four blue-grey bowls on a pale table, seen from above, beside old silver cutlery" fetchpriority="high">
+      <img data-for="Rose" src="img/glaze/rose.webp" srcset="img/glaze/rose-s.webp 720w, img/glaze/rose.webp 1280w" sizes="(max-width: 640px) 100vw, 60vw" width="1280" height="1600" alt="Pink and coral plates and a bowl among pink glassware, seen from above" aria-hidden="true">
+      <img data-for="Cobalt" src="img/glaze/cobalt.webp" srcset="img/glaze/cobalt-s.webp 720w, img/glaze/cobalt.webp 1280w" sizes="(max-width: 640px) 100vw, 60vw" width="1280" height="1600" alt="Three blue bowls stacked one inside the other on a dark blue table" aria-hidden="true">
+      <img data-for="Oat" src="img/glaze/oat.webp" srcset="img/glaze/oat-s.webp 662w, img/glaze/oat.webp 1176w" sizes="(max-width: 640px) 100vw, 60vw" width="1176" height="1600" alt="Speckled cream plates and small bowls on a pink ground" aria-hidden="true">
+      <img data-for="Celadon" src="img/glaze/celadon.webp" srcset="img/glaze/celadon-s.webp 720w, img/glaze/celadon.webp 1280w" sizes="(max-width: 640px) 100vw, 60vw" width="1280" height="1600" alt="Pale green tea bowl on its saucer beside larger green bowls on marble" aria-hidden="true">
+      <img data-for="Iron" src="img/glaze/iron.webp" srcset="img/glaze/iron-s.webp 720w, img/glaze/iron.webp 1280w" sizes="(max-width: 640px) 100vw, 60vw" width="1280" height="1600" alt="Large bowl, rust and pale blue inside with a near-black rim, on an ochre ground" aria-hidden="true">
+    </div>
+  </section>
+
+  <ul class="wrap facts" aria-label="Studio facts">
+    <li>Firing since 1996</li>
+    <li class="num">Two gas kilns, 1,260 °C</li>
+    <li>Six glazes, mixed here</li>
+    <li>Every piece dishwasher safe</li>
+  </ul>
+
+  <section aria-labelledby="ranges-h">
+    <h2 class="sr" id="ranges-h">The range</h2>
+    <ul class="ranges">
+      <li><a class="range" data-glaze="Rose" href="catalog.html?type=Plates"><img src="img/products/rose-c.webp" alt="" width="900" height="900" loading="lazy"><div><h3>Plates</h3><p class="num">200 to 300 mm</p></div></a></li>
+      <li><a class="range" data-glaze="Sea" href="catalog.html?type=Bowls"><img src="img/products/sea-c.webp" alt="" width="900" height="900" loading="lazy"><div><h3>Bowls</h3><p class="num">130 to 220 mm</p></div></a></li>
+      <li><a class="range" data-glaze="Cobalt" href="catalog.html?type=Serving+bowls"><img src="img/products/cob-a.webp" alt="" width="900" height="900" loading="lazy"><div><h3>Serving bowls</h3><p class="num">260 to 300 mm</p></div></a></li>
+      <li><a class="range" data-glaze="Celadon" href="catalog.html?type=Cups+and+dishes"><img src="img/products/cel-b.webp" alt="" width="900" height="900" loading="lazy"><div><h3>Cups and dishes</h3><p class="num">90 to 350 ml</p></div></a></li>
+    </ul>
+  </section>
+
+  <section class="band" id="studio">
+    <div class="wrap studio">
+      <h2>Nine people and two kilns by the harbor</h2>
+      <img src="img/wheel.webp" alt="Potter's hands smoothing the rim of a bowl turning on the wheel" width="1600" height="1068" loading="lazy">
+      <div class="tell">
+        <p>Ferrow started in 1996 with one second-hand kiln in an old net loft in Port Ferrow, Oregon. Nine of us now throw, trim, glaze and pack every piece in the same building.</p>
+        <p class="num">We fire two gas kilns to 1,260 °C, four times a week. That heat closes the clay, so plates keep water out through years of daily service.</p>
+        <img src="img/greenware.webp" alt="Unfired cups, bowls and saucers stacked close together before glazing" width="1600" height="1028" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="order" id="ordering">
+    <img src="img/table.webp" alt="Restaurant table laid with blue plates, glasses and folded napkins" width="1600" height="1067" loading="lazy">
+    <div class="wrap">
+      <h2>How ordering works</h2>
+      <ol>
+        <li><h3>Samples</h3><p class="num">Choose any three pieces for $60. We take the $60 off your first order.</p></li>
+        <li><h3>Minimum order</h3><p>Six cartons, in any mix of pieces and glazes.</p></li>
+        <li><h3>Lead time</h3><p>Five weeks from your deposit. Repeat orders take three.</p></li>
+        <li><h3>Delivery</h3><p>By pallet across the lower 48 states. Report a breakage within seven days and we replace the piece.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band" id="enquire">
+    <div class="wrap quote">
+      <div>
+        <h2>Request the trade price list</h2>
+        <p class="lead">Tell us what you serve and how many seats or shelves you have, and we will suggest sizes to match.</p>
+        <address>
+          <a class="num" href="tel:+15035550142">(503) 555-0142</a>
+          <a href="mailto:trade@example.com">trade@example.com</a>
+        </address>
+      </div>
+      <form class="form" id="enquiry">
+        <div class="field"><label for="f-name">Name</label><input type="text" id="f-name" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="f-company">Business</label><input type="text" id="f-company" name="company" autocomplete="organization" required></div>
+        <div class="field"><label for="f-email">Email</label><input type="email" id="f-email" name="email" autocomplete="email" required></div>
+        <div class="field"><label for="f-type">Type of business</label><select id="f-type" name="type"><option>Cafe</option><option>Restaurant</option><option>Shop</option><option>Other</option></select></div>
+        <div class="field full"><label for="f-message">What you need</label><textarea id="f-message" name="message" required></textarea></div>
+        <button class="btn" type="submit">Request the price list</button>
+        <p class="said" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+</div>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h2>Ferrow Stoneware</h2>
+        <address>14 Net Loft Lane, Port Ferrow, Oregon<br>A made-up address in a made-up town</address>
+      </div>
+      <div>
+        <h2>Catalog</h2>
+        <ul>
+          <li><a href="catalog.html?type=Plates">Plates</a></li>
+          <li><a href="catalog.html?type=Bowls">Bowls</a></li>
+          <li><a href="catalog.html?type=Serving+bowls">Serving bowls</a></li>
+          <li><a href="catalog.html?type=Cups+and+dishes">Cups and dishes</a></li>
+          <li><a href="trade-catalog-sample.pdf">Print catalog sample (PDF)</a></li>
+        </ul>
+      </div>
+      <div class="direct">
+        <h2>Contact</h2>
+        <a class="num" href="tel:+15035550142">(503) 555-0142</a>
+        <a href="mailto:trade@example.com">trade@example.com</a>
+      </div>
+    </div>
+    <p class="demo-note">Demo site for a made-up company, built as a portfolio example. Photos credited on the <a href="credits.html">credits page</a>.</p>
+  </div>
+</footer>
+</body>
+</html>
